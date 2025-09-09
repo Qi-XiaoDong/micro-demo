@@ -1,0 +1,30 @@
+{
+  "name": "micro-demo",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Micro frontend monorepo (micro-app) with shared root config",
+  "packageManager": "pnpm@9.5.0",
+  "scripts": {
+    "dev": "pnpm -r --parallel dev",
+    "dev:main": "pnpm --filter micro-app-main dev",
+    "dev:workflow": "pnpm --filter sub-app-workflow dev",
+    "build": "pnpm -r build",
+    "lint": "eslint \"packages/**/*.{js,vue}\"",
+    "lint:fix": "eslint \"packages/**/*.{js,vue}\" --fix",
+    "format": "prettier --write \"packages/**/*.{js,vue,json,md,css,scss}\""
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.31.0",
+    "@vitejs/plugin-vue": "^6.0.1",
+    "@vue/eslint-config-prettier": "^10.2.0",
+    "eslint": "^9.31.0",
+    "eslint-plugin-vue": "~10.3.0",
+    "globals": "^16.3.0",
+    "prettier": "3.6.2",
+    "vite": "^7.0.6",
+    "vite-plugin-vue-devtools": "^8.0.0"
+  },
+  "keywords": [],
+  "author": "qxdwork@aliyun.com",
+  "license": "ISC"
+}

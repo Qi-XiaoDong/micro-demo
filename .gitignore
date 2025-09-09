@@ -1,0 +1,27 @@
+# Root ignore
+node_modules
+dist
+dist-ssr
+coverage
+pnpm-debug.log*
+*.log
+.DS_Store
+*.local
+
+# IDE
+.idea
+.vscode
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.vscode/*
+!.vscode/extensions.json
+
+# Cypress artifacts
+cypress/videos/
+cypress/screenshots/
+
+# TS build info
+*.tsbuildinfo

@@ -1,0 +1,10 @@
+{
+  "work-flow": {
+    "name": "work-flow",
+    "baseroute": "/work-flow",
+    "devUrl": "http://localhost:9521/",
+    "prodUrl": "/work-flow/",
+    "activeRule": "/work-flow",
+    "props": { "title": "工作流" }
+  }
+}
