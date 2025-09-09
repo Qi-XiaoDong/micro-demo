@@ -5,7 +5,15 @@ const emit = defineEmits<{}>()
 </script>
 
 <template>
-  <div>工作流首页</div>
+  <div class="home">工作流首页</div>
 </template>
 
-<style lang="scss" scope></style>
+<style lang="scss" scope>
+.home {
+  font-size: 20px;
+  font-weight: bold;
+  color: #409eff;
+  text-align: center;
+  margin-top: 20px;
+}
+</style>
