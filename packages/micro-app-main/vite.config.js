@@ -6,7 +6,6 @@ import vueDevTools from 'vite-plugin-vue-devtools'
 // 独立 Vite 配置：该应用可自由调整，不再依赖共享文件
 export default defineConfig(({ mode, command }) => {
   const env = loadEnv(mode, process.cwd())
-  console.log('env', env)
   const { VITE_APP_PORT } = env
   return {
     plugins: [vue(), vueDevTools()],

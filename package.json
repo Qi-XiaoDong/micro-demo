@@ -8,7 +8,8 @@
     "dev": "pnpm -r --parallel dev",
     "dev:main": "pnpm --filter micro-app-main dev",
     "dev:workflow": "pnpm --filter sub-app-workflow dev",
-    "build": "pnpm -r build",
+    "build:workflow": "pnpm --filter sub-app-workflow build",
+    "build:main": "pnpm --filter sub-app-main build",
     "lint": "eslint \"packages/**/*.{js,vue}\"",
     "lint:fix": "eslint \"packages/**/*.{js,vue}\" --fix",
     "format": "prettier --write \"packages/**/*.{js,vue,json,md,css,scss}\""

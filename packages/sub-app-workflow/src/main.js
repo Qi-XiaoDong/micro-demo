@@ -1,7 +1,7 @@
 import { createApp } from 'vue'
 import { createPinia } from 'pinia'
 import App from './App.vue'
-import 'shared-assets/style/index.css'
+import '@shared/assets/style/index.css'
 import router from './router'
 
 bootstrap()
